@@ -1,0 +1,12 @@
+{
+  "config": {
+    "name": "SkillboxSearchEngine",
+    "version": "1.0.0",
+    "max_responses": 5
+  },
+  "files": [
+    "/home/vvs/Documents/Skillbox/skillbox_search_engine/resources/file001.txt",
+    "/home/vvs/Documents/Skillbox/skillbox_search_engine/resources/file002.txt",
+    "/home/vvs/Documents/Skillbox/skillbox_search_engine/resources/file003.txt"
+  ]
+}

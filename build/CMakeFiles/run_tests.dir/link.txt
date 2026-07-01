@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/run_tests.dir/tests/InvertedIndex_test.cpp.o CMakeFiles/run_tests.dir/src/InvertedIndex.cpp.o CMakeFiles/run_tests.dir/src/ConverterJSON.cpp.o CMakeFiles/run_tests.dir/src/SearchServer.cpp.o -o run_tests  lib/libgtest_main.a lib/libgtest.a 
