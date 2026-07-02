@@ -7,7 +7,7 @@ int main() {
     std::cout << "Search Engine starting..." << std::endl;
 
     try {
-        ConverterJSON converter("/home/vvs/Documents/Skillbox/skillbox_search_engine/config.json", "/home/vvs/Documents/Skillbox/skillbox_search_engine/requests.json", "/home/vvs/Documents/Skillbox/skillbox_search_engine/answers.json");
+        ConverterJSON converter("config.json", "requests.json", "answers.json");
 
         std::cout << "Reading text documents..." << std::endl;
         auto documents = converter.GetTextDocuments();

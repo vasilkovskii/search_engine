@@ -28,7 +28,7 @@ TEST(TestCaseSearchServer, TestSimple) {
     // SearchServer srv(idx);
     // std::vector<std::vector<RelativeIndex>> result = srv.search(request);
 
-    ConverterJSON conv("/home/vvs/Documents/Skillbox/skillbox_search_engine/config.json", "/home/vvs/Documents/Skillbox/skillbox_search_engine/requests.json", "/home/vvs/Documents/Skillbox/skillbox_search_engine/answers.json");
+    ConverterJSON conv("config.json", "requests.json", "answers.json");
 
     SearchServer srv(idx, conv);
     std::vector<std::vector<RelativeIndex>> result = srv.search(request);
@@ -78,7 +78,7 @@ TEST(TestCaseSearchServer, TestTop5) {
 
     // SearchServer srv(idx);
 
-    ConverterJSON conv("/home/vvs/Documents/Skillbox/skillbox_search_engine/config.json", "/home/vvs/Documents/Skillbox/skillbox_search_engine/requests.json", "/home/vvs/Documents/Skillbox/skillbox_search_engine/answers.json");
+    ConverterJSON conv("config.json", "requests.json", "answers.json");
 
     SearchServer srv(idx, conv);
     std::vector<std::vector<RelativeIndex>> result = srv.search(request);

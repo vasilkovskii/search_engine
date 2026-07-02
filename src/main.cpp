@@ -5,14 +5,10 @@
 #include <iostream>
 
 int main(int argc, char* argv[]) {
-    if (argc < 4) {
-        std::cerr << "Usage: " << argv[0] << " <config_path> <requests_path> <answers_path>" << std::endl;
-        return 1;
-    }
 
-    std::string configPath = argv[1];
-    std::string requestsPath = argv[2];
-    std::string answersPath = argv[3];
+    std::string configPath = "config.json";
+    std::string requestsPath = "requests.json";
+    std::string answersPath = "answers.json";
 
     try {
 

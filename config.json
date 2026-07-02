@@ -5,8 +5,8 @@
     "max_responses": 5
   },
   "files": [
-    "/home/vvs/Documents/Skillbox/skillbox_search_engine/resources/file001.txt",
-    "/home/vvs/Documents/Skillbox/skillbox_search_engine/resources/file002.txt",
-    "/home/vvs/Documents/Skillbox/skillbox_search_engine/resources/file003.txt"
+    "resources/file001.txt",
+    "resources/file002.txt",
+    "resources/file003.txt"
   ]
 }
